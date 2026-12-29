@@ -1,0 +1,5 @@
+httpx
+openai
+anthropic
+Pillow
+python-dotenv>=1.0
